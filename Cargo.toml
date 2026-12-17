@@ -19,8 +19,10 @@ libcosmic = { git = "https://github.com/pop-os/libcosmic", default-features = fa
     "desktop",
     "multi-window",
     "winit",
+    "a11y",
 ] }
 cosmic-config = { git = "https://github.com/pop-os/libcosmic" }
+iced_accessibility = { git = "https://github.com/pop-os/libcosmic", package = "iced_accessibility" }
 freedesktop-icons = { package = "cosmic-freedesktop-icons", git = "https://github.com/pop-os/freedesktop-icons" }
 
 memmap2 = "0.9.10"
